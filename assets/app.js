@@ -76,7 +76,7 @@
       image: "images/Image_04.png",
       images: ["images/Image_04.png", "images/Image_03.png", "images/Image_01.png", "images/Image_02.png"],
       tagline: "33MP full-frame sensor, real-time autofocus and 4K60 video — built for creators who never compromise.",
-      desc: "Capture every moment with exceptional clarity using the Sony Alpha 7 IV, a powerful full-frame mirrorless camera designed for professional creators and photography enthusiasts. Featuring advanced autofocus, impressive image quality, and stunning 4K video capabilities, it delivers outstanding performance for portraits, landscapes, events, and cinematic content. Experience creative freedom with technology built to bring every vision to life.",
+      desc: "Capture every moment with exceptional clarity using the Sony Alpha 7 IV, a powerful full-frame mirrorless camera designed for professional creators and photography enthusiasts. Featuring advanced autofocus, impressive image quality, and stunning 4K video capabilities, it delivers outstanding performance for portraits, landscapes, events, and cinematic content. Experience creative freedom with technology built to bring every vision to life, frame after frame.",
       highlights: ["BIONZ XR processor for 33MP stills at 10fps", "S-Cinetone and 4K 60p 10-bit 4:2:2 recording", "Dual card slots with USB-C tethering and live streaming"],
       specs: [
         ["cpu", "Sensor", "33MP Full-Frame CMOS"],
@@ -102,7 +102,7 @@
       image: "images/Image_02.png",
       images: ["images/Image_02.png", "images/Image_04.png"],
       tagline: "Full-frame image quality in the smallest Alpha body we have ever shipped.",
-      desc: "The Alpha 7C II packs a 33MP full-frame sensor, AI-driven subject recognition and 4K 60p video into a body that slips into a jacket pocket. It is the camera you carry every day, so the photographs you would otherwise miss still happen.",
+      desc: "The Alpha 7C II packs a 33MP full-frame sensor, AI-driven subject recognition and 4K 60p video into a body that slips into a jacket pocket. It is the camera you carry every day, so the photographs you would otherwise miss still happen: quiet streets at dusk, a friend mid-laugh, the first light on a rooftop before the city wakes.",
       highlights: ["33MP full-frame in a 514g body", "AI-based subject recognition autofocus", "4K 60p 10-bit with S-Log3"],
       specs: [
         ["cpu", "Sensor", "33MP Full-Frame CMOS"],
@@ -128,7 +128,7 @@
       image: "images/Image_08.png",
       images: ["images/Image_08.png"],
       tagline: "The one lens that covers a whole wedding day without changing glass.",
-      desc: "A constant f/2.8 standard zoom with four XD linear motors, a 22% lighter build and edge-to-edge sharpness wide open. Weather sealed and built for full-time professionals who shoot people, places and everything between.",
+      desc: "A constant f/2.8 standard zoom with four XD linear motors, a 22% lighter build and edge-to-edge sharpness wide open. Weather sealed, quick to focus and balanced enough for a full day on the shoulder, it covers reports, weddings and portraits without a second lens in the bag. The one lens that stays on the camera while everything else stays home.",
       highlights: ["Constant f/2.8 aperture across the range", "Four XD linear motors for silent focus", "Dust and moisture resistant construction"],
       specs: [
         ["filter", "Mount", "Sony E-Mount"],
@@ -154,7 +154,7 @@
       image: "images/Image_11.png",
       images: ["images/Image_11.png"],
       tagline: "Cabin-ready, fully padded and quiet enough for a cathedral.",
-      desc: "A 22-litre backpack with a removable camera insert, side access, a 16-inch laptop sleeve and a weatherproof waxed shell. Built for long days walking cities where the light keeps changing.",
+      desc: "A 22-litre backpack with a removable camera insert, side access, a 16-inch laptop sleeve and a weatherproof waxed shell. Built for long days walking cities where the light keeps changing, with a padded harness, a tripod strap and a rain cover tucked into the base. Two-thirds of the bag opens flat when you need to pack fast at the airport.",
       highlights: ["Removable padded insert for 1 body + 4 lenses", "Side access without setting the bag down", "16-inch laptop sleeve and tripod straps"],
       specs: [
         ["bag", "Capacity", "22 litres"],
@@ -180,7 +180,7 @@
       image: "images/Image_09.png",
       images: ["images/Image_09.png"],
       tagline: "1.1 kg of carbon that holds a full-frame body steady in wind.",
-      desc: "Five carbon-fibre leg sections fold to 34cm and support 12kg, with a machined ball head, a spirit level and a hook for ballast. It disappears into a day bag and still holds a 70-200mm steady at blue hour.",
+      desc: "Five carbon-fibre leg sections fold to 34cm and support 12kg, with a machined ball head, a spirit level and a hook for ballast. It disappears into a day bag and still holds a 70-200mm steady at blue hour, when every other photographer has given up. Carbon legs damp vibration better than aluminium, so long exposures stay sharp even in a breeze.",
       highlights: ["12kg payload at a 1.1kg carry weight", "Folds to 34cm for cabin luggage", "Machined ball head with independent pan lock"],
       specs: [
         ["activity", "Payload", "12 kg"],
@@ -206,7 +206,7 @@
       image: "images/Image_10.png",
       images: ["images/Image_10.png"],
       tagline: "Long exposures without colour casts or guesswork.",
-      desc: "ND8, ND64 and ND1000 filters in 82mm with a 16-layer coating, brass threading and a slim magnetic frame. Stack them for waterfalls at midday or open up to f/1.4 in bright sun.",
+      desc: "ND8, ND64 and ND1000 filters in 82mm with a 16-layer coating, brass threading and a slim magnetic frame. Stack them for waterfalls at midday, or open up to f/1.4 in bright sun without clipping highlights, and keep colour faithful across all three densities. A leather case holds all three, with a cleaning cloth and a step-up ring for smaller lenses.",
       highlights: ["ND8, ND64 and ND1000 in one case", "16-layer multi-coating, no colour cast", "Slim brass frame, no vignetting"],
       specs: [
         ["filter", "Thread", "82 mm"],

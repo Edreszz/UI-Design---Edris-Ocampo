@@ -451,8 +451,11 @@
     </div>
     <div class="foot-bottom">
       <p>© 2026 LUMIXA. All rights reserved.</p>
-      <div class="legal"><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html#terms">Terms &amp; Conditions</a><a href="legal.html#accessibility">Accessibility</a><a href="tokens.html">Design tokens</a></div>
-      <div class="pay"><span>VISA</span><span>MC</span><span>AMEX</span><span>PayPal</span><span>Pay</span></div>
+      <div class="foot-actions">
+        <button class="to-top" type="button" data-to-top>${ic("up")}Back to top</button>
+        <div class="legal"><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html#terms">Terms &amp; Conditions</a><button class="legal-btn" type="button" data-cookie-settings>Cookies</button><a href="legal.html#accessibility">Accessibility</a><a href="tokens.html">Design tokens</a></div>
+        <div class="pay"><span>VISA</span><span>MC</span><span>AMEX</span><span>PayPal</span><span>Pay</span></div>
+      </div>
     </div>
   </div>`;
   }
@@ -514,6 +517,15 @@
 
   <button class="top-btn" type="button" data-top aria-label="Back to top" title="Back to top">${ic("up")}</button>
 
+  <section class="cookies" id="cookies" role="dialog" aria-label="Cookie preferences" hidden>
+    <h4>${ic("spark")}We use cookies</h4>
+    <p>Essential cookies keep your cart, wishlist, theme and accent working. With your permission we also use analytics cookies to see which gear people look at most. Read the <a href="legal.html#cookies">cookie policy</a>.</p>
+    <div class="row">
+      <button class="btn btn--accent" type="button" data-cookie-accept>Accept all</button>
+      <button class="btn btn--ghost" type="button" data-cookie-necessary>Necessary only</button>
+    </div>
+  </section>
+
   <button class="chat-fab" type="button" data-chat-open aria-expanded="false" aria-controls="chat">${ic("chat")}Chat with us</button>
   <section class="chat" id="chat" aria-hidden="true" aria-label="Chat with a LUMIXA specialist">
     <div class="chat-head">
@@ -530,6 +542,29 @@
     </form>
   </section>
   <div class="toasts" role="status" aria-live="polite"></div>`;
+  }
+
+  /* ---------- cookies ---------- */
+  const COOKIE_KEY = "lumixa.cookies";
+  function showCookies(on) {
+    const c = document.getElementById("cookies");
+    if (!c) return;
+    c.hidden = !on;
+    document.documentElement.dataset.cookies = on ? "open" : "";
+    const h = on ? c.getBoundingClientRect().height + 12 : 0;
+    document.documentElement.style.setProperty("--cookie-h", h + "px");
+  }
+  function initCookies() {
+    showCookies(!store.read(COOKIE_KEY, null));
+    window.addEventListener("resize", () => {
+      const c = document.getElementById("cookies");
+      if (c && !c.hidden) showCookies(true);
+    }, { passive: true });
+  }
+  function saveCookies(choice) {
+    store.write(COOKIE_KEY, { choice: choice, at: Date.now() });
+    showCookies(false);
+    toast(choice === "all" ? "Preferences saved — analytics cookies allowed" : "Preferences saved — essential cookies only", "check");
   }
 
   /* ---------- panels ---------- */
@@ -1036,6 +1071,10 @@
         toast("This is a demo checkout — no payment is taken", "lock");
         return;
       }
+      if (t.closest("[data-cookie-accept]")) { saveCookies("all"); return; }
+      if (t.closest("[data-cookie-necessary]")) { saveCookies("necessary"); return; }
+      if (t.closest("[data-cookie-settings]")) { showCookies(true); return; }
+      if (t.closest("[data-to-top]")) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
       if (t.closest("[data-top]")) {
         window.scrollTo({ top: 0, behavior: "smooth" });
         return;
@@ -1068,7 +1107,7 @@
     });
 
     // back to top
-    const top = document.querySelector("[data-top]");
+    const top = document.querySelector(".top-btn");
     const onScroll = () => top && top.classList.toggle("show", window.scrollY > 600);
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
@@ -1186,6 +1225,7 @@
     renderSearch("");
 
     const openLightbox = initLightbox();
+    initCookies();
     if (document.body.dataset.page === "product") initProduct();
     if (document.body.dataset.page === "shop") initShop();
     renderCartPage();

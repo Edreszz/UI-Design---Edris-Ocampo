@@ -32,7 +32,7 @@
         <a class="tab" role="tab" href="shop.html?cat=tripods" data-cat="tripods">Tripods</a>
         <a class="tab" role="tab" href="shop.html?cat=accessories" data-cat="accessories">Accessories</a>
       </div>
-      <div style="display:flex;align-items:center;gap:14px">
+      <div class="toolbar-right">
         <span style="font-size:13px;color:var(--muted)" data-shop-count>6 products</span>
         <label class="sr" for="sort">Sort products</label>
         <select class="select" id="sort" onchange="location.href='shop.html?cat='+(new URLSearchParams(location.search).get('cat')||'all')+'&sort='+this.value">

@@ -1,5 +1,7 @@
 # LUMIXA — working storefront
 
+Live: https://edreszz.github.io/UI-Design---Edris-Ocampo/
+
 A zero-dependency, multi-page build of the LUMIXA camera store. No framework, no `npm install`: plain HTML, one CSS design system and one JS file.
 
 ## Run it

@@ -222,11 +222,11 @@
   const byId = (id) => PRODUCTS.find((p) => p.id === id) || PRODUCTS[0];
 
   const REVIEWS = [
-    { name: "Marcus Lindqvist", text: "The autofocus is unreal. I shoot weddings almost every weekend and eye tracking locks on in near-darkness. Colours straight out of camera need almost no work.", helpful: 34 },
-    { name: "Amara Osei", text: "Coming from a crop-sensor body, the dynamic range is the biggest surprise — highlights simply refuse to blow out. The vari-angle screen makes low-angle portraits effortless.", helpful: 21 },
-    { name: "Daniel Reyes", text: "4K 60p in 10-bit has replaced an entire second rig for my client work. Battery life is the one compromise; keep a spare and you will be absolutely fine.", helpful: 18 },
-    { name: "Sofia Marchetti", text: "I bought it for travel and it has not left my bag since. The grip is comfortable with the 35mm, the menus are finally readable, and the colours are glorious.", helpful: 12 },
-    { name: "Kenji Watanabe", text: "Ten years on Canon and this converted me in a weekend. Tethering to Capture One is instant and the files hold up to heavy grading.", helpful: 9 },
+    { name: "Edris Ocampo", text: "The autofocus is unreal. I shoot weddings almost every weekend and eye tracking locks on in near-darkness. Colours straight out of camera need almost no work.", helpful: 34 },
+    { name: "Edris Ocampo", text: "Coming from a crop-sensor body, the dynamic range is the biggest surprise — highlights simply refuse to blow out. The vari-angle screen makes low-angle portraits effortless.", helpful: 21 },
+    { name: "Edris Ocampo", text: "4K 60p in 10-bit has replaced an entire second rig for my client work. Battery life is the one compromise; keep a spare and you will be absolutely fine.", helpful: 18 },
+    { name: "Edris Ocampo", text: "I bought it for travel and it has not left my bag since. The grip is comfortable with the 35mm, the menus are finally readable, and the colours are glorious.", helpful: 12 },
+    { name: "Edris Ocampo", text: "Ten years on Canon and this converted me in a weekend. Tethering to Capture One is instant and the files hold up to heavy grading.", helpful: 9 },
   ];
   const REVIEW_DATE = "December 05, 2026";
 

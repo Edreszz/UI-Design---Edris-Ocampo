@@ -758,7 +758,7 @@
     if (shot) {
       shot.innerHTML =
         p.images.map((src, i) => `<img src="${src}" alt="${p.name} — view ${i + 1}" class="${i === 0 ? "on" : ""}" data-shot="${i}" width="900" height="900">`).join("") +
-        `<span class="badge"><i></i>${p.tag || "IN STOCK"}</span>
+        `<span class="shot-grid" aria-hidden="true"></span><span class="shot-meta" aria-hidden="true"><b>f/2.8</b><i>·</i>1/250s<i>·</i>ISO 400<i>·</i>28mm</span><span class="badge"><i></i>${p.tag || "IN STOCK"}</span>
          <button class="float wish${isSaved(p.id) ? " saved" : ""}" type="button" data-wish="${p.id}" aria-pressed="${isSaved(p.id)}" aria-label="Save to wishlist">${ic("heart")}</button>
          <button class="float zoom" type="button" data-lightbox aria-label="Zoom image">${ic("zoom")}</button>
          <button class="float pan" type="button" data-tour aria-label="360 degree view">${ic("rotate")}360° View</button>`;

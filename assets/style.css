@@ -681,19 +681,20 @@ html[data-cookies="open"] .top-btn { bottom: calc(96px + var(--cookie-h, 0px)); 
 .toolbar > * { min-width: 0; }
 .toolbar.center { flex-direction: column; align-items: center; gap: 14px; }
 .toolbar.center .tabs { justify-content: center; width: 100%; }
-.toolbar.center .toolbar-right { margin-left: 0; justify-content: center; width: 100%; }
+.toolbar.center .toolbar-right { margin-left: 0; justify-content: center; width: 100%; gap: 20px; }
 .tools-right, .toolbar-right { display: flex; align-items: center; gap: 14px; flex: 0 0 auto; margin-left: auto; }
 .tabs { display: flex; gap: 8px; flex-wrap: wrap; flex: 1 1 auto; }
 .tab { flex: 0 0 auto; }
 .tab {
   height: 38px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--border);
   background: var(--bg); font-size: 13px; font-weight: 600; color: var(--muted);
+  display: inline-flex; align-items: center; justify-content: center; text-align: center;
   transition: all 0.2s var(--ease);
 }
 .tab:hover { color: var(--text); border-color: var(--muted); }
 .tab[aria-selected="true"], .tab[aria-current="page"] { background: var(--text); border-color: var(--text); color: var(--bg); }
 .tab[aria-current="page"]:hover { color: var(--bg); }
-.select { height: 38px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--text); padding: 0 34px 0 16px; font: inherit; font-size: 13px; font-weight: 600; appearance: none; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: calc(100% - 18px) 17px, calc(100% - 13px) 17px; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }
+.select { height: 38px; min-width: 168px; max-width: 200px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--text); padding: 0 38px 0 18px; font: inherit; font-size: 13px; font-weight: 600; text-align: left; appearance: none; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: calc(100% - 20px) 17px, calc(100% - 14px) 17px; background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; }
 .shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 24px; padding: 40px 0 88px; }
 
 /* content pages */

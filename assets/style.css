@@ -212,6 +212,8 @@ header.site {
 }
 .section-head h2 { font-size: 40px; font-weight: 800; max-width: 660px; }
 .section-head p { color: var(--muted); font-size: 15px; max-width: 420px; }
+.section-head.center { flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+.section-head.center h2, .section-head.center p { margin-left: auto; margin-right: auto; }
 .lede { color: var(--muted); font-size: 17px; line-height: 1.75; max-width: 620px; }
 .stars { display: inline-flex; gap: 2px; color: var(--accent); }
 .stars svg { width: 15px; height: 15px; fill: currentColor; }
@@ -669,8 +671,16 @@ html[data-cookies="open"] .top-btn { bottom: calc(96px + var(--cookie-h, 0px)); 
 .page-head { padding: 56px 0 40px; }
 .page-head h1 { font-size: 52px; font-weight: 800; margin-top: 18px; }
 .page-head p { color: var(--muted); font-size: 16px; margin-top: 16px; max-width: 560px; }
+.page-head.center { text-align: center; }
+.page-head.center .crumbs { justify-content: center; }
+.page-head.center h1 { margin-left: auto; margin-right: auto; }
+.page-head.center p { margin-left: auto; margin-right: auto; }
+.page-head.center h1 + p { max-width: 620px; }
 .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
 .toolbar > * { min-width: 0; }
+.toolbar.center { flex-direction: column; align-items: center; gap: 14px; }
+.toolbar.center .tabs { justify-content: center; width: 100%; }
+.toolbar.center .toolbar-right { margin-left: 0; justify-content: center; width: 100%; }
 .tools-right, .toolbar-right { display: flex; align-items: center; gap: 14px; flex: 0 0 auto; margin-left: auto; }
 .tabs { display: flex; gap: 8px; flex-wrap: wrap; flex: 1 1 auto; }
 .tab { flex: 0 0 auto; }
@@ -793,6 +803,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1
   .nav-links { display: none; }
   .burger { display: inline-flex; }
   .toolbar { flex-direction: column; align-items: stretch; gap: 14px; }
+  .toolbar.center { align-items: center; }
   .toolbar-right { justify-content: space-between; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .shot { aspect-ratio: 4 / 3; }

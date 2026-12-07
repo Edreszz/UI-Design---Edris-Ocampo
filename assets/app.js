@@ -35,6 +35,7 @@
     fb: '<path d="M14.5 21v-7.2h2.6l.5-3h-3.1V9c0-.9.3-1.5 1.6-1.5h1.6V4.8c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4v2H9v3h2.3V21h3.2Z"/>',
     yt: '<rect x="3" y="6" width="18" height="12" rx="4"/><path d="m11 9.6 4.4 2.4-4.4 2.4V9.6Z"/>',
     tt: '<path d="M9.5 18a3 3 0 1 0 3-3V4c.9 2.6 2.6 4.1 5 4.4"/>',
+    xx: '<path d="M17.5 3h3.4l-7.4 8.5L22 21h-6.8l-5.3-6.9L3.8 21H.4l7.9-9.1L.8 3h7l4.8 6.3L17.5 3Zm-1.2 16h1.9L6.9 4.9H4.8L16.3 19Z"/>',
     shield: '<path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/>',
     headphones: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6.5" rx="2"/><rect x="17" y="13" width="4" height="6.5" rx="2"/>',
     cpu: '<rect x="7" y="7" width="10" height="10" rx="2.5"/><path d="M10 2.5v3M14 2.5v3M10 18.5v3M14 18.5v3M2.5 10h3M2.5 14h3M18.5 10h3M18.5 14h3"/>',
@@ -52,7 +53,7 @@
     tag: '<path d="M20 12.5 12.5 20 4 11.5V4h7.5L20 12.5Z"/><circle cx="8.5" cy="8.5" r="1.1"/>',
     globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.5 4.6 4.5 12.4 0 17-4.5-4.6-4.5-12.4 0-17Z"/>',
   };
-  const FILLED = new Set(["star"]);
+  const FILLED = new Set(["star", "xx"]);
   function ic(name, cls) {
     const body = P[name] || "";
     const fill = FILLED.has(name) ? "currentColor" : "none";
@@ -390,11 +391,11 @@
   /* ---------- shared chrome ---------- */
   const NAV = [
     ["Home", "index.html", "home"],
-    ["Cameras", "shop.html?cat=cameras", "cameras"],
+    ["Shop", "shop.html", "shop"],
     ["Lenses", "shop.html?cat=lenses", "lenses"],
-    ["Accessories", "shop.html?cat=accessories", "accessories"],
-    ["Photography", "photography.html", "photography"],
+    ["Support", "support.html", "support"],
     ["About Us", "about.html", "about"],
+    ["Cart", "cart.html", "cart"],
   ];
   const page = document.body.dataset.page || "";
 
@@ -422,31 +423,40 @@
         <a class="logo" href="index.html" aria-label="PRIMELENS home">${ic("aperture")}<span>PRIMELENS</span></a>
         <p>A curated house of cameras, lenses and tools for photographers who care about every frame. Expert advice, honest pricing, and gear you can trust.</p>
         <div class="socials">
-          <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">${ic("ig")}</a>
-          <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">${ic("fb")}</a>
-          <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">${ic("yt")}</a>
-          <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">${ic("tt")}</a>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">${ic("fb")}</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">${ic("ig")}</a>
+          <a href="https://x.com" target="_blank" rel="noopener" aria-label="X" title="X">${ic("xx")}</a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">${ic("yt")}</a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">${ic("tt")}</a>
         </div>
       </div>
-      <div class="foot-col"><h4>EXPLORE</h4><ul>
+      <div class="foot-col"><h4>SHOP</h4><ul>
         <li><a href="shop.html?cat=cameras">Cameras</a></li>
         <li><a href="shop.html?cat=lenses">Lenses</a></li>
-        <li><a href="shop.html?cat=accessories">Accessories</a></li>
+        <li><a href="shop.html?cat=bags">Bags</a></li>
+        <li><a href="shop.html?cat=tripods">Tripods</a></li>
         <li><a href="shop.html?sort=new">New Arrivals</a></li>
-        <li><a href="shop.html?sort=rating">Best Sellers</a></li>
       </ul></div>
-      <div class="foot-col"><h4>CUSTOMER SUPPORT</h4><ul>
+      <div class="foot-col"><h4>SUPPORT</h4><ul>
         <li><a href="contact.html">Contact Us</a></li>
         <li><a href="support.html#shipping">Shipping Information</a></li>
         <li><a href="support.html#returns">Returns &amp; Refunds</a></li>
         <li><a href="support.html#warranty">Warranty</a></li>
         <li><a href="support.html#faq">FAQs</a></li>
       </ul></div>
-      <div class="foot-col"><h4>FOLLOW US</h4><ul>
-        <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></li>
-        <li><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></li>
-        <li><a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+      <div class="foot-col"><h4>COMPANY</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="photography.html">Photography</a></li>
+        <li><a href="contact.html">Careers</a></li>
+        <li><a href="contact.html">Trade accounts</a></li>
+        <li><a href="tokens.html">Design tokens</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>LEGAL</h4><ul>
+        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+        <li><a href="legal.html#terms">Terms &amp; Conditions</a></li>
+        <li><button class="foot-link" type="button" data-cookie-settings>Cookies</button></li>
+        <li><a href="legal.html#accessibility">Accessibility</a></li>
+        <li><a href="support.html">Help centre</a></li>
       </ul></div>
     </div>
     <div class="foot-bottom">

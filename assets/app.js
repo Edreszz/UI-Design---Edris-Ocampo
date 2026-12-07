@@ -421,7 +421,7 @@
     <div class="foot-cols">
       <div class="foot-brand">
         <a class="logo" href="index.html" aria-label="PRIMELENS home">${ic("aperture")}<span>PRIMELENS</span></a>
-        <p>A curated house of cameras, lenses and tools for photographers who care about every frame. Expert advice, honest pricing, and gear you can trust.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>
         <div class="socials">
           <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">${ic("fb")}</a>
           <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">${ic("ig")}</a>

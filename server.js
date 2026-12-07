@@ -31,7 +31,7 @@ http
       if (err) {
         res.writeHead(404, { "Content-Type": "text/html; charset=utf-8" });
         res.end(
-          '<!doctype html><meta charset="utf-8"><title>Not found</title><body style="font-family:Inter,system-ui;padding:64px;background:#0d0d0e;color:#f4f4f5"><h1 style="font-size:32px">404</h1><p style="color:#9e9ea3">That page is not part of the LUMIXA demo.</p><a href="/" style="color:#d97735">Back to the store</a></body>'
+          '<!doctype html><meta charset="utf-8"><title>Not found</title><body style="font-family:Inter,system-ui;padding:64px;background:#0d0d0e;color:#f4f4f5"><h1 style="font-size:32px">404</h1><p style="color:#9e9ea3">That page is not part of the PRIMELENS demo.</p><a href="/" style="color:#d97735">Back to the store</a></body>'
         );
         return;
       }
@@ -42,4 +42,4 @@ http
       res.end(data);
     });
   })
-  .listen(port, () => console.log(`LUMIXA running at http://localhost:${port}`));
+  .listen(port, () => console.log(`PRIMELENS running at http://localhost:${port}`));

@@ -1,8 +1,8 @@
-# LUMIXA — working storefront
+# PRIMELENS — working storefront
 
 Live: https://edreszz.github.io/UI-Design---Edris-Ocampo/
 
-A zero-dependency, multi-page build of the LUMIXA camera store. No framework, no `npm install`: plain HTML, one CSS design system and one JS file.
+A zero-dependency, multi-page build of the PRIMELENS camera store. No framework, no `npm install`: plain HTML, one CSS design system and one JS file.
 
 ## Run it
 
@@ -36,7 +36,7 @@ The server binds all interfaces, so anyone on your network can open `http://<you
 
 ## Interactions
 
-Sticky header · gallery thumbnails with fade + keyboard arrows · hover zoom and click-to-zoom lightbox · 360° cycling · wishlist (panel + count) · kit and finish selection · quantity stepper · add to cart with toast, counter and drawer · cart page with quantity and remove · promo code (`LUMIXA10`) · accordions for specs, support and FAQ · review "helpful" votes and reveal-more · search overlay (`/` to focus) · newsletter and contact validation · dark mode · five accent palettes · back-to-top · chat widget with canned replies · mobile drawer menu.
+Sticky header · gallery thumbnails with fade + keyboard arrows · hover zoom and click-to-zoom lightbox · 360° cycling · wishlist (panel + count) · kit and finish selection · quantity stepper · add to cart with toast, counter and drawer · cart page with quantity and remove · promo code (`PRIMELENS10`) · accordions for specs, support and FAQ · review "helpful" votes and reveal-more · search overlay (`/` to focus) · newsletter and contact validation · dark mode · five accent palettes · back-to-top · chat widget with canned replies · mobile drawer menu.
 
 ## Accessibility
 
@@ -54,7 +54,7 @@ The whole folder is a ready static site, so GitHub Pages can serve it with no bu
 cd site
 git init -b main
 git add .
-git commit -m "LUMIXA storefront — HTML, CSS, JS"
+git commit -m "PRIMELENS storefront — HTML, CSS, JS"
 git remote add origin https://github.com/<your-user>/<your-repo>.git
 git push -u origin main
 ```

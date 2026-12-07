@@ -1,4 +1,4 @@
-/* LUMIXA — shared UI, state and interactions */
+/* PRIMELENS — shared UI, state and interactions */
 (function () {
   "use strict";
 
@@ -249,13 +249,13 @@
     },
   };
   const state = {
-    cart: store.read("lumixa.cart", []),
-    wish: store.read("lumixa.wish", []),
-    theme: store.read("lumixa.theme", null),
-    accent: store.read("lumixa.accent", "ember"),
+    cart: store.read("primelens.cart", []),
+    wish: store.read("primelens.wish", []),
+    theme: store.read("primelens.theme", null),
+    accent: store.read("primelens.accent", "ember"),
   };
-  const saveCart = () => store.write("lumixa.cart", state.cart);
-  const saveWish = () => store.write("lumixa.wish", state.wish);
+  const saveCart = () => store.write("primelens.cart", state.cart);
+  const saveWish = () => store.write("primelens.wish", state.wish);
   const cartQty = () => state.cart.reduce((n, l) => n + l.qty, 0);
   const cartTotal = () => state.cart.reduce((n, l) => n + l.qty * l.price, 0);
 
@@ -274,12 +274,12 @@
   }
   function toggleTheme() {
     state.theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    store.write("lumixa.theme", state.theme);
+    store.write("primelens.theme", state.theme);
     applyTheme();
   }
   function setAccent(a) {
     state.accent = a;
-    store.write("lumixa.accent", a);
+    store.write("primelens.accent", a);
     applyTheme();
   }
 
@@ -401,7 +401,7 @@
   function headerHTML() {
     return `<div class="announce">${ic("truck")}<span>Complimentary express shipping on orders over $500</span><span class="long">· 30-day returns</span></div>
   <div class="wrap"><div class="nav">
-    <a class="logo" href="index.html" aria-label="LUMIXA home">${ic("aperture")}<span>LUMIXA</span></a>
+    <a class="logo" href="index.html" aria-label="PRIMELENS home">${ic("aperture")}<span>PRIMELENS</span></a>
     <nav class="nav-links" aria-label="Primary">${NAV.map((n) => `<a href="${n[1]}"${page === n[2] || (page === "product" && n[2] === "cameras") ? ' aria-current="page"' : ""}>${n[0]}</a>`).join("")}</nav>
     <div class="nav-actions">
       <button class="icon-btn" type="button" data-open="search" aria-label="Search products" title="Search">${ic("search")}</button>
@@ -419,7 +419,7 @@
     return `<div class="wrap">
     <div class="foot-cols">
       <div class="foot-brand">
-        <a class="logo" href="index.html" aria-label="LUMIXA home">${ic("aperture")}<span>LUMIXA</span></a>
+        <a class="logo" href="index.html" aria-label="PRIMELENS home">${ic("aperture")}<span>PRIMELENS</span></a>
         <p>A curated house of cameras, lenses and tools for photographers who care about every frame. Expert advice, honest pricing, and gear you can trust.</p>
         <div class="socials">
           <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">${ic("ig")}</a>
@@ -450,7 +450,7 @@
       </ul></div>
     </div>
     <div class="foot-bottom">
-      <p>© 2026 LUMIXA. All rights reserved.</p>
+      <p>© 2026 PRIMELENS. All rights reserved.</p>
       <div class="foot-actions">
         <button class="to-top" type="button" data-to-top>${ic("up")}Back to top</button>
         <div class="legal"><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html#terms">Terms &amp; Conditions</a><button class="legal-btn" type="button" data-cookie-settings>Cookies</button><a href="legal.html#accessibility">Accessibility</a><a href="tokens.html">Design tokens</a></div>
@@ -527,14 +527,14 @@
   </section>
 
   <button class="chat-fab" type="button" data-chat-open aria-expanded="false" aria-controls="chat">${ic("chat")}Chat with us</button>
-  <section class="chat" id="chat" aria-hidden="true" aria-label="Chat with a LUMIXA specialist">
+  <section class="chat" id="chat" aria-hidden="true" aria-label="Chat with a PRIMELENS specialist">
     <div class="chat-head">
       <span class="dot">${ic("chat")}</span>
-      <div><b>LUMIXA Studio</b><em>Specialists online</em></div>
+      <div><b>PRIMELENS Studio</b><em>Specialists online</em></div>
       <button type="button" data-chat-close aria-label="Close chat">${ic("x")}</button>
     </div>
     <div class="chat-log" id="chat-log">
-      <div class="msg bot">Hi! I am Ada from the LUMIXA studio. Looking for a body, a lens, or advice on a trip? Ask me anything.</div>
+      <div class="msg bot">Hi! I am Ada from the PRIMELENS studio. Looking for a body, a lens, or advice on a trip? Ask me anything.</div>
     </div>
     <form class="chat-form" data-chat-form>
       <input type="text" placeholder="Ask about gear, shipping…" aria-label="Message" autocomplete="off">
@@ -545,7 +545,7 @@
   }
 
   /* ---------- cookies ---------- */
-  const COOKIE_KEY = "lumixa.cookies";
+  const COOKIE_KEY = "primelens.cookies";
   function showCookies(on) {
     const c = document.getElementById("cookies");
     if (!c) return;
@@ -717,7 +717,7 @@
   function initProduct() {
     const params = new URLSearchParams(location.search);
     const p = byId(params.get("id") || "sony-a7-iv");
-    document.title = p.name + " — LUMIXA";
+    document.title = p.name + " — PRIMELENS";
 
     const set = (sel, val, prop) => {
       document.querySelectorAll(sel).forEach((el) => (prop === "html" ? (el.innerHTML = val) : (el.textContent = val)));
@@ -875,7 +875,7 @@
     }
     const count = document.querySelector("[data-shop-count]");
     if (count) count.textContent = list.length + " product" + (list.length === 1 ? "" : "s");
-    document.title = (cat === "all" ? "Shop" : cats[cat]) + " — LUMIXA";
+    document.title = (cat === "all" ? "Shop" : cats[cat]) + " — PRIMELENS";
   }
 
   /* ---------- lightbox ---------- */
@@ -1151,11 +1151,11 @@
       if (form.matches("[data-promo]")) {
         e.preventDefault();
         const code = form.querySelector("input").value.trim().toUpperCase();
-        toast(code === "LUMIXA10" ? "Code applied — 10% off your order" : "That code is not valid in this demo", "tag");
+        toast(code === "PRIMELENS10" ? "Code applied — 10% off your order" : "That code is not valid in this demo", "tag");
       }
       if (form.matches("[data-account]")) {
         e.preventDefault();
-        toast("Signed in as demo@lumixa.studio", "user");
+        toast("Signed in as demo@primelens.studio", "user");
       }
     });
 

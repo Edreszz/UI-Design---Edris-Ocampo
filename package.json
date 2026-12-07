@@ -1,8 +1,8 @@
 {
-  "name": "lumixa-storefront",
+  "name": "primelens-storefront",
   "version": "1.0.0",
   "private": true,
-  "description": "LUMIXA — premium camera storefront. Plain HTML, CSS and JS, no build step.",
+  "description": "PRIMELENS — premium camera storefront. Plain HTML, CSS and JS, no build step.",
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart — LUMIXA</title>
+<meta name="description" content="Review your LUMIXA cart, adjust quantities and check out securely.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="cart">
+<a class="sr" href="#main">Skip to content</a>
+<header class="site" id="site-header"></header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+      <span aria-current="page">Cart</span></nav>
+    <h1>Your cart.</h1>
+    <p>Everything is reserved for 60 minutes. Free express shipping unlocks at $500.</p>
+  </div>
+
+  <div class="wrap cart-grid">
+    <div>
+      <div id="cart-lines" aria-live="polite"></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px">
+        <a class="btn btn--ghost btn--sm btn--pill" href="shop.html">Continue shopping</a>
+        <a class="btn btn--ghost btn--sm btn--pill" href="support.html#returns">Returns &amp; refunds</a>
+      </div>
+    </div>
+    <aside aria-label="Order summary">
+      <div class="summary">
+        <h2 style="font-size:18px">Order summary</h2>
+        <div id="cart-summary-body" aria-live="polite"></div>
+        <form class="form" data-promo style="gap:8px">
+          <label class="sr" for="promo">Promo code</label>
+          <div style="display:flex;gap:8px">
+            <input class="input" id="promo" placeholder="Promo code" style="flex:1">
+            <button class="btn btn--soft btn--sm" type="submit" style="height:46px;border-radius:var(--r-md)">Apply</button>
+          </div>
+          <p class="note-sm" style="color:var(--muted);margin:0">Try <b>LUMIXA10</b> for 10% off.</p>
+        </form>
+      </div>
+      <div class="tile-card" style="margin-top:16px;gap:10px">
+        <p style="display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:16px;height:16px;color:var(--accent)"><path d="M3 7h10v9H3zM13 10h4l3.5 3.5V16H13z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.2" cy="18" r="1.6"/></svg>
+          Same-day dispatch before 15:00
+        </p>
+        <p style="display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:16px;height:16px;color:var(--accent)"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20.5 4.5V8h-3.5"/></svg>
+          30-day returns, prepaid label
+        </p>
+        <p style="display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:16px;height:16px;color:var(--accent)"><path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          Official 2-year warranty
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <section class="section--surface section--tight" style="margin-bottom:88px">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+      <p style="font-size:14px;color:var(--muted)">Need a second opinion before you commit?</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn--sm btn--pill" href="contact.html">Talk to a specialist</a>
+        <a class="btn btn--ghost btn--sm btn--pill" href="index.html?id=fe-24-70">Add the 24-70mm</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site" id="site-footer"></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

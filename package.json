@@ -1,0 +1,13 @@
+{
+  "name": "lumixa-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LUMIXA — premium camera storefront. Plain HTML, CSS and JS, no build step.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

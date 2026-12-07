@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design tokens — LUMIXA</title>
+<meta name="description" content="Colour codes, type scale and spacing used across the LUMIXA storefront.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="tokens">
+<a class="sr" href="#main">Skip to content</a>
+<header class="site" id="site-header"></header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+      <span aria-current="page">Design tokens</span></nav>
+    <h1>Colour, type &amp; spacing.</h1>
+    <p>Every value used in this storefront, in one place. Colours list the light and dark theme values; type rows match the tokens in <code>assets/style.css</code>.</p>
+  </div>
+
+  <section class="wrap" style="padding-bottom:56px" aria-labelledby="colour-title">
+    <p class="eyebrow" id="colour-title">Core palette</p>
+    <table class="tbl">
+      <thead><tr><th></th><th>Token</th><th>Light</th><th>Dark</th><th>Used for</th></tr></thead>
+      <tbody>
+        <tr><td><i class="dot" style="--c:#ffffff;--ring:1px solid var(--border)"></i></td><td><code>--bg</code></td><td>#FFFFFF</td><td>#0D0D0E</td><td>Page background</td></tr>
+        <tr><td><i class="dot" style="--c:#f5f6f7"></i></td><td><code>--surface</code></td><td>#F5F6F7</td><td>#17181A</td><td>Image plates, cards, banded sections</td></tr>
+        <tr><td><i class="dot" style="--c:#eceef0"></i></td><td><code>--surface-2</code></td><td>#ECEEF0</td><td>#202124</td><td>Progress tracks, hover fills</td></tr>
+        <tr><td><i class="dot" style="--c:#171717"></i></td><td><code>--text</code></td><td>#171717</td><td>#F4F4F5</td><td>Headings, primary copy, dark buttons</td></tr>
+        <tr><td><i class="dot" style="--c:#3d3d3d"></i></td><td><code>--text-soft</code></td><td>#3D3D3D</td><td>#D6D6D9</td><td>Long-form paragraphs, review copy</td></tr>
+        <tr><td><i class="dot" style="--c:#777777"></i></td><td><code>--muted</code></td><td>#777777</td><td>#9E9EA3</td><td>Captions, meta, helper labels</td></tr>
+        <tr><td><i class="dot" style="--c:#e8e8e8;--ring:1px solid var(--border)"></i></td><td><code>--border</code></td><td>#E8E8E8</td><td>#2A2B2E</td><td>Dividers, field outlines</td></tr>
+        <tr><td><i class="dot" style="--c:#151515"></i></td><td><code>--dark</code></td><td>#151515</td><td>#08080A</td><td>Announcement, newsletter, footer</td></tr>
+        <tr><td><i class="dot" style="--c:#d97735"></i></td><td><code>--accent</code></td><td>#D97735</td><td>#D97735</td><td>CTAs, stars, active nav, badges</td></tr>
+        <tr><td><i class="dot" style="--c:#c0662a"></i></td><td><code>--accent-strong</code></td><td>#C0662A</td><td>#C0662A</td><td>Accent hover, text on accent-soft</td></tr>
+        <tr><td><i class="dot" style="--c:#fdf0e6;--ring:1px solid var(--border)"></i></td><td><code>--accent-soft</code></td><td>#FDF0E6</td><td>#2A1D14</td><td>Selected kit, save pill</td></tr>
+        <tr><td><i class="dot" style="--c:#2f7d53"></i></td><td><code>--success</code></td><td>#2F7D53</td><td>#4CB586</td><td>In stock, verified, free shipping</td></tr>
+        <tr><td><i class="dot" style="--c:#2f5fd0"></i></td><td><code>--accent / cobalt</code></td><td>#2F5FD0</td><td>#2F5FD0</td><td>Palette option 2</td></tr>
+        <tr><td><i class="dot" style="--c:#2f7d53"></i></td><td><code>--accent / forest</code></td><td>#2F7D53</td><td>#2F7D53</td><td>Palette option 3</td></tr>
+        <tr><td><i class="dot" style="--c:#8a4276"></i></td><td><code>--accent / plum</code></td><td>#8A4276</td><td>#8A4276</td><td>Palette option 4</td></tr>
+        <tr><td><i class="dot" style="--c:#4c5a6b"></i></td><td><code>--accent / slate</code></td><td>#4C5A6B</td><td>#4C5A6B</td><td>Palette option 5</td></tr>
+      </tbody>
+    </table>
+
+    <p class="eyebrow" style="margin-top:40px">Extended neutrals</p>
+    <div class="dots">
+      <span><i class="dot" style="--c:#2e2e2e"></i><code>#2E2E2E</code> dark hairline</span>
+      <span><i class="dot" style="--c:#262626"></i><code>#262626</code> dark divider</span>
+      <span><i class="dot" style="--c:#1f1f1f"></i><code>#1F1F1F</code> dark input</span>
+      <span><i class="dot" style="--c:#1a1a1a"></i><code>#1A1A1A</code> dark chip</span>
+      <span><i class="dot" style="--c:#4a4a4a"></i><code>#4A4A4A</code> menu text</span>
+      <span><i class="dot" style="--c:#6e6e6e"></i><code>#6E6E6E</code> dark note</span>
+      <span><i class="dot" style="--c:#7a7a7a"></i><code>#7A7A7A</code> footer label</span>
+      <span><i class="dot" style="--c:#8c8c8c"></i><code>#8C8C8C</code> placeholder</span>
+      <span><i class="dot" style="--c:#9a9a9a"></i><code>#9A9A9A</code> muted icon</span>
+      <span><i class="dot" style="--c:#a0a0a0"></i><code>#A0A0A0</code> struck price</span>
+      <span><i class="dot" style="--c:#a8a8a8"></i><code>#A8A8A8</code> body on dark</span>
+      <span><i class="dot" style="--c:#b4b4b4"></i><code>#B4B4B4</code> crumb chevron</span>
+      <span><i class="dot" style="--c:#c0c0c0"></i><code>#C0C0C0</code> inactive chevron</span>
+      <span><i class="dot" style="--c:#c9c9c9"></i><code>#C9C9C9</code> footer link</span>
+      <span><i class="dot" style="--c:#c9cbcf"></i><code>#C9CBCF</code> silver finish</span>
+      <span><i class="dot" style="--c:#d6d6d6"></i><code>#D6D6D6</code> radio outline</span>
+      <span><i class="dot" style="--c:#e4e5e7"></i><code>#E4E5E7</code> rating track</span>
+      <span><i class="dot" style="--c:#edeeef"></i><code>#EDEEEF</code> wireframe fill</span>
+      <span><i class="dot" style="--c:#fdF3ea;--ring:1px solid var(--border)"></i><code>#FDF3EA</code> selected kit</span>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:56px" aria-labelledby="type-title">
+    <p class="eyebrow" id="type-title">Type scale — Inter (UI) · Manrope (display)</p>
+    <table class="tbl tbl--type">
+      <thead><tr><th></th><th>Role</th><th>Family · weight</th><th>Size / line</th><th>Tracking</th><th>Used for</th></tr></thead>
+      <tbody>
+        <tr><td class="aa" style="font-family:var(--display);font-size:54px;font-weight:800;letter-spacing:-1.4px">Aa</td><td>Display XXL</td><td>Manrope · 800</td><td>54 / 56</td><td>-1.4</td><td>Product title (desktop)</td></tr>
+        <tr><td class="aa" style="font-family:var(--display);font-size:44px;font-weight:800;letter-spacing:-1.2px">Aa</td><td>Display XL</td><td>Manrope · 800</td><td>44 / 46</td><td>-1.2</td><td>Product title (tablet)</td></tr>
+        <tr><td class="aa" style="font-family:var(--display);font-size:40px;font-weight:800;letter-spacing:-1px">Aa</td><td>Display L</td><td>Manrope · 800</td><td>40 / 45</td><td>-1</td><td>Section headings (desktop)</td></tr>
+        <tr><td class="aa" style="font-family:var(--display);font-size:36px;font-weight:800;letter-spacing:-.8px">Aa</td><td>Display M</td><td>Manrope · 800</td><td>36 / 38</td><td>-0.8</td><td>Price, drawer CTA</td></tr>
+        <tr><td class="aa" style="font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.6px">Aa</td><td>Display S</td><td>Manrope · 800</td><td>26 / 30</td><td>-0.6</td><td>Section headings (mobile)</td></tr>
+        <tr><td class="aa" style="font-family:var(--display);font-size:18px;font-weight:800">Aa</td><td>Display XS</td><td>Manrope · 800</td><td>18 / 22</td><td>0</td><td>Cart drawer, small headings</td></tr>
+        <tr><td class="aa" style="font-size:17px">Aa</td><td>Body L</td><td>Inter · 400</td><td>17 / 30</td><td>0</td><td>Description, long paragraphs</td></tr>
+        <tr><td class="aa" style="font-size:15px">Aa</td><td>Body M</td><td>Inter · 400</td><td>15 / 26</td><td>0</td><td>Review copy, price rows</td></tr>
+        <tr><td class="aa" style="font-size:14px">Aa</td><td>Body S</td><td>Inter · 400</td><td>14 / 22</td><td>0</td><td>Links, form fields, service copy</td></tr>
+        <tr><td class="aa" style="font-size:13px">Aa</td><td>Body XS</td><td>Inter · 400</td><td>13 / 21</td><td>0</td><td>Perks, meta rows, helper copy</td></tr>
+        <tr><td class="aa" style="font-size:12px">Aa</td><td>Caption</td><td>Inter · 400</td><td>12 / 18</td><td>0</td><td>Dates, footnotes, legal</td></tr>
+        <tr><td class="aa" style="font-size:11px;font-weight:700;letter-spacing:1.6px">Aa</td><td>Eyebrow</td><td>Inter · 700</td><td>11 / 13</td><td>1.6</td><td>Uppercase eyebrows</td></tr>
+        <tr><td class="aa" style="font-size:10px;font-weight:700;letter-spacing:1.2px">Aa</td><td>Micro</td><td>Inter · 700</td><td>10 / 12</td><td>1.2</td><td>Badges, pills, counters</td></tr>
+        <tr><td class="aa" style="font-size:15px;font-weight:600">Aa</td><td>Button</td><td>Inter · 600</td><td>15 / 20</td><td>0</td><td>CTA labels</td></tr>
+        <tr><td class="aa" style="font-family:var(--display);font-size:21px;font-weight:800;letter-spacing:2.4px">Aa</td><td>Wordmark</td><td>Manrope · 800</td><td>21 / 24</td><td>2.4</td><td>LUMIXA logotype</td></tr>
+      </tbody>
+    </table>
+    <p class="note-sm" style="color:var(--muted)">Fallback stack: <code>system-ui, -apple-system, "Segoe UI", sans-serif</code>. Radii 10 / 12 / 16 / 20 / 999. Shadows 0 2 10 (6%), 0 10 30 (10%), 0 24 60 (16%).</p>
+  </section>
+
+  <section class="wrap" style="padding-bottom:88px" aria-labelledby="space-title">
+    <p class="eyebrow" id="space-title">Spacing — 8px system</p>
+    <div class="spaces">
+      <div><span style="height:8px"></span><b>8px</b></div>
+      <div><span style="height:16px"></span><b>16px</b></div>
+      <div><span style="height:24px"></span><b>24px</b></div>
+      <div><span style="height:32px"></span><b>32px</b></div>
+      <div><span style="height:48px"></span><b>48px</b></div>
+      <div><span style="height:64px"></span><b>64px</b></div>
+      <div><span style="height:88px"></span><b>88px</b></div>
+    </div>
+  </section>
+</main>
+<footer class="site" id="site-footer"></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

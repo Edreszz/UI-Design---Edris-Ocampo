@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — LUMIXA</title>
+<meta name="description" content="Cameras, lenses, bags, tripods and accessories at LUMIXA. Hand-picked gear, tested in the field.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="shop">
+<a class="sr" href="#main">Skip to content</a>
+<header class="site" id="site-header"></header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+      <span aria-current="page">Shop</span></nav>
+    <h1 data-shop-title>The full collection</h1>
+    <p data-shop-sub>Every body, lens and tool we stock.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="Categories">
+        <a class="tab" role="tab" href="shop.html?cat=all" data-cat="all">All gear</a>
+        <a class="tab" role="tab" href="shop.html?cat=cameras" data-cat="cameras">Cameras</a>
+        <a class="tab" role="tab" href="shop.html?cat=lenses" data-cat="lenses">Lenses</a>
+        <a class="tab" role="tab" href="shop.html?cat=bags" data-cat="bags">Bags</a>
+        <a class="tab" role="tab" href="shop.html?cat=tripods" data-cat="tripods">Tripods</a>
+        <a class="tab" role="tab" href="shop.html?cat=accessories" data-cat="accessories">Accessories</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <span style="font-size:13px;color:var(--muted)" data-shop-count>6 products</span>
+        <label class="sr" for="sort">Sort products</label>
+        <select class="select" id="sort" onchange="location.href='shop.html?cat='+(new URLSearchParams(location.search).get('cat')||'all')+'&sort='+this.value">
+          <option value="featured">Featured</option>
+          <option value="new">New arrivals</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="rating">Top rated</option>
+        </select>
+      </div>
+    </div>
+    <div class="shop-grid" id="shop-grid" aria-live="polite"></div>
+  </div>
+
+  <section class="section--surface section" aria-labelledby="help-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:28px">
+        <div><p class="eyebrow">Need a hand choosing?</p>
+          <h2 id="help-title" style="margin-top:14px">Our studio answers in minutes.</h2></div>
+        <a class="btn btn--ghost btn--sm btn--pill" href="contact.html">Talk to a specialist
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="tiles">
+        <a class="tile-card" href="support.html#shipping">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h10v9H3zM13 10h4l3.5 3.5V16H13z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.2" cy="18" r="1.6"/></svg>
+          <h3>Free express shipping</h3><p>On every order over $500, tracked door to door with same-day dispatch before 15:00.</p>
+        </a>
+        <a class="tile-card" href="support.html#returns">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20.5 4.5V8h-3.5"/></svg>
+          <h3>30-day returns</h3><p>Shoot with it for a month. If it is not for you, we send a prepaid label and refund in full.</p>
+        </a>
+        <a class="tile-card" href="support.html#warranty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3>Official warranty</h3><p>Manufacturer warranty on every body and lens, handled by our own service desk.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site" id="site-footer"></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

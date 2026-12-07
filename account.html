@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your account — LUMIXA</title>
+<meta name="description" content="Sign in to your LUMIXA account to track orders, save gear and manage warranty registrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="account">
+<a class="sr" href="#main">Skip to content</a>
+<header class="site" id="site-header"></header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+      <span aria-current="page">Account</span></nav>
+    <h1>Welcome back.</h1>
+    <p>Sign in to track orders, keep your wishlist across devices and register warranty on new gear.</p>
+  </div>
+
+  <section class="wrap" style="padding-bottom:88px">
+    <div class="split" style="grid-template-columns:1fr 1fr;align-items:start;gap:56px">
+      <form class="form" data-account style="background:var(--surface);padding:32px;border-radius:var(--r-xl)">
+        <h2 style="font-size:22px;margin-bottom:6px">Sign in</h2>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:10px">This is a demo — any email works.</p>
+        <div><label for="a-email">Email</label><input class="input" id="a-email" type="email" placeholder="you@example.com" required></div>
+        <div><label for="a-pass">Password</label><input class="input" id="a-pass" type="password" placeholder="••••••••" required></div>
+        <button class="btn btn--accent" type="submit">Sign in</button>
+        <p style="font-size:13px;color:var(--muted)">New here? <a href="account.html" style="color:var(--accent);font-weight:600">Create an account</a></p>
+      </form>
+      <div style="display:grid;gap:16px">
+        <div class="tile-card"><h3>Order tracking</h3><p>Every order shows live carrier status, from our packing bench to your door.</p></div>
+        <div class="tile-card"><h3>Saved gear</h3><p>Your wishlist follows you between devices — including the palette and theme you pick.</p></div>
+        <div class="tile-card"><h3>Warranty wallet</h3><p>Serial numbers and invoices in one place, so a repair never needs a receipt hunt.</p></div>
+        <a class="btn btn--ghost btn--sm btn--pill" href="cart.html">View your cart</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site" id="site-footer"></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

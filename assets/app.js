@@ -1116,9 +1116,27 @@
       if (e.target.id === "search-input") renderSearch(e.target.value);
     });
 
-    // back to top
+    // back to top + scroll progress + sticky header state
     const top = document.querySelector(".top-btn");
-    const onScroll = () => top && top.classList.toggle("show", window.scrollY > 600);
+    const progress = document.createElement("div");
+    progress.className = "scroll-progress";
+    progress.setAttribute("aria-hidden", "true");
+    document.body.appendChild(progress);
+    const siteHeader = document.querySelector("header.site");
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const el = document.documentElement;
+        const max = el.scrollHeight - window.innerHeight;
+        const y = el.scrollTop || window.scrollY;
+        progress.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
+        if (top) top.classList.toggle("show", y > 600);
+        if (siteHeader) siteHeader.classList.toggle("scrolled", y > 6);
+        ticking = false;
+      });
+    };
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
 
@@ -1169,17 +1187,19 @@
       }
     });
 
-    // reveal on scroll
+    // reveal on scroll — both directions, staggered
     const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
       entries.forEach((en) => {
-        if (en.isIntersecting) {
-          en.target.classList.add("in");
-          io.unobserve(en.target);
-        }
+        en.target.classList.toggle("in", en.isIntersecting);
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 }) : null;
+    }, { rootMargin: "-2% 0px -8% 0px", threshold: 0.06 }) : null;
     const observe = () => {
-      document.querySelectorAll("[data-reveal], .reveal").forEach((el) => {
+      document.querySelectorAll(".section-head, .page-head, .newsletter > *, .tile-card, .photo, .service, .acc").forEach((el) => {
+        if (!el.hasAttribute("data-reveal")) el.setAttribute("data-reveal", "");
+      });
+      const items = [...document.querySelectorAll("[data-reveal], .reveal")];
+      items.forEach((el, i) => {
+        if (!el.style.transitionDelay) el.style.transitionDelay = (i % 6) * 55 + "ms";
         if (io) io.observe(el);
         else el.classList.add("in");
       });
@@ -1189,7 +1209,7 @@
       });
     };
     observe();
-    setTimeout(observe, 60);
+    setTimeout(observe, 80);
   }
 
   const REPLIES = [

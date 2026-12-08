@@ -544,7 +544,7 @@
       <button type="button" data-chat-close aria-label="Close chat">${ic("x")}</button>
     </div>
     <div class="chat-log" id="chat-log">
-      <div class="msg bot">Hi! I am Ada from the PRIMELENS studio. Looking for a body, a lens, or advice on a trip? Ask me anything.</div>
+      <div class="msg bot">Hi! I am Edris from the PRIMELENS studio. Looking for a body, a lens, or advice on a trip? Ask me anything.</div>
     </div>
     <form class="chat-form" data-chat-form>
       <input type="text" placeholder="Ask about gear, shipping…" aria-label="Message" autocomplete="off">

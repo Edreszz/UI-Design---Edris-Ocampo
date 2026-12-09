@@ -223,11 +223,11 @@
   const byId = (id) => PRODUCTS.find((p) => p.id === id) || PRODUCTS[0];
 
   const REVIEWS = [
-    { name: "Edris Ocampo", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.", helpful: 34 },
-    { name: "Edris Ocampo", text: "Nullam quis risus eget urna mollis ornare vel eu leo. Aenean lacinia bibendum nulla sed consectetur. Vestibulum id ligula porta felis euismod semper.", helpful: 21 },
-    { name: "Edris Ocampo", text: "Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.", helpful: 18 },
-    { name: "Edris Ocampo", text: "Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Curabitur blandit tempus porttitor. Etiam porta sem malesuada magna mollis euismod.", helpful: 12 },
-    { name: "Edris Ocampo", text: "Sed posuere consectetur est at lobortis. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Donec id elit non mi porta gravida at eget metus.", helpful: 9 },
+    { name: "Edris Ocampo", text: "The autofocus is unreal. I shoot weddings almost every weekend and eye tracking locks on in near-darkness. Colours straight out of camera need almost no work.", helpful: 34 },
+    { name: "Edris Ocampo", text: "Coming from a crop-sensor body, the dynamic range is the biggest surprise — highlights simply refuse to blow out. The vari-angle screen makes low-angle portraits effortless.", helpful: 21 },
+    { name: "Edris Ocampo", text: "4K 60p in 10-bit has replaced an entire second rig for my client work. Battery life is the one compromise; keep a spare and you will be absolutely fine.", helpful: 18 },
+    { name: "Edris Ocampo", text: "I bought it for travel and it has not left my bag since. The grip is comfortable with the 35mm, the menus are finally readable, and the colours are glorious.", helpful: 12 },
+    { name: "Edris Ocampo", text: "Ten years on Canon and this converted me in a weekend. Tethering to Capture One is instant and the files hold up to heavy grading.", helpful: 9 },
   ];
   const REVIEW_DATE = "December 05, 2026";
 
@@ -421,7 +421,7 @@
     <div class="foot-cols">
       <div class="foot-brand">
         <a class="logo" href="index.html" aria-label="PRIMELENS home">${ic("aperture")}<span>PRIMELENS</span></a>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>
+        <p>A curated house of cameras, lenses and tools for photographers who care about every frame. Expert advice, honest pricing, and gear you can trust.</p>
         <div class="socials">
           <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">${ic("fb")}</a>
           <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">${ic("ig")}</a>

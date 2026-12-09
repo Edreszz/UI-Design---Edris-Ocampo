@@ -967,3 +967,17 @@ body { counter-reset: sec; }
   .dots { grid-template-columns: 1fr 1fr; }
   .spaces { flex-wrap: wrap; }
 }
+
+/* ---------- aside layouts (support, legal) ---------- */
+.with-aside { display: grid; grid-template-columns: 280px 1fr; gap: 56px; align-items: start; }
+.aside-nav { position: sticky; top: calc(var(--header-h) + 24px); }
+@media (max-width: 980px) {
+  .with-aside { grid-template-columns: 1fr; gap: 28px; }
+  .aside-nav { position: static; top: auto; }
+  .with-aside > nav ul { grid-template-columns: 1fr 1fr; display: grid; gap: 8px; }
+}
+@media (max-width: 620px) {
+  .with-aside { gap: 22px; }
+  .with-aside > nav ul { grid-template-columns: 1fr; }
+  .split { gap: 28px; }
+}
